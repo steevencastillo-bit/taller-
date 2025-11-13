@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111; 
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #20232a;
+    color: #aaa;
+    font-size: 14px;
+    width: 100%;
+    margin-top: auto; 
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #f7d202; 
+}
+
+.card-raza-genero {
+    font-size: 0.9em;
+    color: #f7d202;
+    margin: 0 0 10px 0;
+}
+
+.grid-personajes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.card-info {
+    padding: 10px 10px 15px;
+    text-align: left;
+    background-color: #1f1f1f; 
+    flex-grow: 1; 
+    min-height: 120px; 
+}
+
+header {
+    text-align: center;
+    background-color: #20232a; 
+    padding: 20px 0;
+    width: 100%;
+}
+
+.logo {
+    width: 600px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+main {
+    flex-grow: 1;
+    width: 100%;
+    max-width: 1600px; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card img {
+    width: 80%; 
+    max-height: 100%; 
+    height: auto;
+    object-fit: contain; 
+    border-radius: 0;
+    display: block;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #222; 
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column; 
+    height: 550px; 
+}
+
+.card-imagen-contenedor {
+    height: 330px; 
+    background-color: #f5f5f5; 
+    padding: 10px 0;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.card h3 {
+    margin: 0 0 5px 0;
+    color: #fff;
+    font-size: 1.1em;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(247, 210, 2, 0.5);
+}
+
+.fila-info strong {
+    display: block; 
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #fff; 
+    margin-bottom: 0px; 
+}
+
+.fila-info .valor-ki {
+    display: block; 
+    font-size: 0.9em;
+    font-weight: normal;
+    color: #f7d202; 
+    margin-bottom: 5px;
+}
+
+.card-ki-total .valor-ki {
+    font-weight: bold; 
+}
+
+.fila-info {
+    margin: 2px 0;
+    line-height: 1.2;
+}
+
+.error-msg {
+    color: #e74c3c;
+    font-weight: bold;
+}
